@@ -23,7 +23,7 @@
     gtag('config', 'G-ZG3ZSY4N5Y', gaCfg);
   </script>
   <title>SnapPaint: Turn Any Photo Into a Paint by Number (Free App)</title>
-  <meta name="description" content="Turn any photo into a paint by number on your phone. SnapPaint is a free custom paint-by-number app for iPhone, iPad and Android. Your photos never leave your device." />
+  <meta name="description" content="SnapPaint is a free app for iPhone, iPad and Android that turns your own photo into a custom paint by number (color by number) you color in on your screen. Your photos never leave your device." />
   <meta name="robots" content="index, follow" />
 
   <link rel="canonical" href="https://wrjventures.com/snappaint/" />
@@ -55,11 +55,21 @@
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   "name": "SnapPaint",
+  "alternateName": ["SnapPaint: Paint by Number", "SnapPaint - Color Your Photos"],
   "url": "https://wrjventures.com/snappaint/",
   "image": "https://wrjventures.com/snappaint/og.png",
-  "operatingSystem": "iOS, Android",
+  "operatingSystem": "iOS 17 or later, iPadOS 17 or later, Android 8.0 or later",
   "applicationCategory": "GameApplication",
-  "description": "Turn any photo into a paint by number puzzle and color it in on your phone. Conversion runs on your device.",
+  "applicationSubCategory": "Paint by number, color by number",
+  "description": "SnapPaint is a mobile app that turns your own photo into a custom paint by number (color by number) puzzle. You pick a photo and a difficulty, the app converts it into numbered regions and a color palette on your device, and you tap each region to color it in on screen. Free to download with 3 new puzzles a week; a one-time purchase unlocks unlimited puzzles.",
+  "featureList": [
+    "Turns any photo from your library into a custom paint by number",
+    "Three difficulty levels: Quick & Easy, Balanced, Detailed",
+    "Tap numbered regions to color them in on screen, with zoom for fine detail",
+    "Shows the finished painting next to the original photo, ready to share",
+    "Photo conversion runs on your device; photos are never uploaded",
+    "No account needed"
+  ],
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -126,7 +136,31 @@
       "name": "Does it work on iPhone, iPad and Android?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. SnapPaint is available on the App Store for iPhone and iPad, and on Google Play for Android phones and tablets."
+        "text": "Yes. SnapPaint is available on the App Store for iPhone and iPad (iOS 17 or later), and on Google Play for Android phones and tablets (Android 8.0 or later)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there an app that turns my own photo into a paint by number?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. SnapPaint turns any photo from your phone, such as a pet, a family photo, a selfie or a vacation shot, into a custom paint by number that you color in on your screen. It is free on iPhone, iPad and Android."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is SnapPaint a physical paint by number kit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. SnapPaint is a digital app: you color the paint by number on your phone or tablet screen, and nothing is printed or shipped. There is no canvas or paint to buy, and you can start a new puzzle in seconds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I make a paint by number of my pet or family as a gift?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Pick a photo of the person or pet, color it in, and share the finished painting next to the original photo with them. Because it is instant and digital, it works as a last-minute gift."
       }
     }
   ]
@@ -263,6 +297,14 @@
     .section h2 { font-size: clamp(26px, 4vw, 34px); font-weight: 700; text-align: center; margin-bottom: 8px; letter-spacing: -0.01em; color: #1a1a1a; }
     .section .lede { text-align: center; color: #555; font-size: 16px; max-width: 560px; margin: 0 auto 44px; }
 
+    /* WHAT IS */
+    .about { max-width: 720px; margin: 0 auto; }
+    .about p { font-size: 16px; color: #333; margin-bottom: 22px; }
+    .facts { display: grid; grid-template-columns: max-content 1fr; gap: 10px 22px; background: #fff; border: 1px solid #e2ddd2; border-radius: 14px; padding: 22px 26px; font-size: 15px; }
+    .facts dt { font-weight: 700; color: #1a1a1a; }
+    .facts dd { color: #555; }
+    @media (max-width: 600px) { .facts { grid-template-columns: 1fr; gap: 2px; } .facts dd { margin-bottom: 10px; } }
+
     /* STEPS */
     .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
     .step { text-align: center; }
@@ -372,6 +414,23 @@
     </div>
   </section>
 
+  <div class="section">
+    <div class="section-label">What is SnapPaint?</div>
+    <h2>A paint by number app for your own photos</h2>
+    <div class="about">
+      <p><strong>SnapPaint is a free app for iPhone, iPad and Android that turns your own photo into a custom paint by number</strong> (also called color by number). You pick a photo and a difficulty, the app converts it into numbered regions with a matching color palette in a few seconds, and you tap each region to color it in on your screen. When you finish, it shows your painting next to the original photo, ready to share.</p>
+      <dl class="facts">
+        <dt>What it does</dt><dd>Makes a paint by number from any photo in your library: pets, kids, family, selfies, vacation shots</dd>
+        <dt>Price</dt><dd>Free download with 3 new puzzles a week. A one-time purchase unlocks unlimited puzzles. Continuing a puzzle is always free.</dd>
+        <dt>Devices</dt><dd>iPhone and iPad (iOS 17 or later), Android phones and tablets (Android 8.0 or later)</dd>
+        <dt>Privacy</dt><dd>The photo is converted on your device. Photos are never uploaded, and no account is needed.</dd>
+        <dt>Difficulty</dt><dd>Quick &amp; Easy, Balanced or Detailed: from a few minutes to a long, relaxing session</dd>
+        <dt>Format</dt><dd>Digital: you color on screen. It is not a printed canvas kit, so there is nothing to buy or wait for.</dd>
+        <dt>Made by</dt><dd>WRJ Ventures LLC, an independent developer</dd>
+      </dl>
+    </div>
+  </div>
+
   <div class="section scroll-fade">
     <div class="section-label">How it works</div>
     <h2>Three taps to your own puzzle</h2>
@@ -431,7 +490,10 @@
       <details><summary>Are my photos uploaded anywhere?</summary><p>No. The conversion from photo to paint by number runs entirely on your phone or tablet. Your photos are never uploaded, and no account is needed.</p></details>
       <details><summary>What photos work best?</summary><p>Photos with a clear subject and good light work best: pets, portraits, kids, and vacation or landscape shots. Pick Quick &amp; Easy for a short, simple puzzle or Detailed for more colors and finer regions.</p></details>
       <details><summary>Is SnapPaint a paint by number generator?</summary><p>Yes, and a game too. Instead of printing a template, SnapPaint generates a custom paint by number from your photo and lets you color it in right on your screen, then shows your painting next to the original photo.</p></details>
-      <details><summary>Does it work on iPhone, iPad and Android?</summary><p>Yes. SnapPaint is available on the App Store for iPhone and iPad, and on Google Play for Android phones and tablets.</p></details>
+      <details><summary>Does it work on iPhone, iPad and Android?</summary><p>Yes. SnapPaint is available on the App Store for iPhone and iPad (iOS 17 or later), and on Google Play for Android phones and tablets (Android 8.0 or later).</p></details>
+      <details><summary>Is there an app that turns my own photo into a paint by number?</summary><p>Yes. SnapPaint turns any photo from your phone, such as a pet, a family photo, a selfie or a vacation shot, into a custom paint by number that you color in on your screen. It is free on iPhone, iPad and Android.</p></details>
+      <details><summary>Is SnapPaint a physical paint by number kit?</summary><p>No. SnapPaint is a digital app: you color the paint by number on your phone or tablet screen, and nothing is printed or shipped. There is no canvas or paint to buy, and you can start a new puzzle in seconds.</p></details>
+      <details><summary>Can I make a paint by number of my pet or family as a gift?</summary><p>Yes. Pick a photo of the person or pet, color it in, and share the finished painting next to the original photo with them. Because it is instant and digital, it works as a last-minute gift.</p></details>
     </div>
   </div>
 

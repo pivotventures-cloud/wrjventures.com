@@ -1,0 +1,20 @@
+# WRJ Ventures
+
+> WRJ Ventures LLC is an independent developer of mobile apps for iPhone, iPad and Android.
+
+## SnapPaint
+
+SnapPaint is a free app for iPhone, iPad and Android that turns your own photo into a custom paint by number (color by number). You pick a photo from your library and a difficulty (Quick & Easy, Balanced or Detailed). The app converts it on your device into numbered regions with a matching color palette, and you tap each region to color it in on your screen. When you finish, it shows the painting next to the original photo, ready to share.
+
+- Price: free download with 3 new puzzles a week; a one-time purchase unlocks unlimited puzzles; continuing a puzzle is always free.
+- Devices: iPhone and iPad (iOS 17 or later); Android phones and tablets (Android 8.0 or later).
+- Privacy: photos are converted on the device and never uploaded; no account needed.
+- Format: digital, colored on screen. Not a printed canvas kit.
+
+- [SnapPaint page](https://wrjventures.com/snappaint/): features, FAQ and download links
+- [App Store](https://apps.apple.com/us/app/snappaint-color-your-photos/id6790002034)
+- [Google Play](https://play.google.com/store/apps/details?id=com.wrjventures.snappaint)
+
+## Other apps
+
+- [SparkDry](https://wrjventures.com/sparkdry/): car wash weather app that tells you when to wash your car
